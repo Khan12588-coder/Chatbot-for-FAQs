@@ -1,0 +1,84 @@
+{
+  "faqs": [
+    {
+      "question": "What are the admission requirements?",
+      "answer": "Admission requires a high school diploma with at least 60% marks, a valid entrance test score, and submission of all required documents including transcripts, ID proof, and a passport-sized photograph."
+    },
+    {
+      "question": "How can I apply for admission?",
+      "answer": "You can apply online through our official admissions portal. Fill the application form, upload required documents, pay the application fee, and submit before the deadline."
+    },
+    {
+      "question": "What is the application deadline?",
+      "answer": "The application deadline for the Fall semester is July 31st, and for the Spring semester it is December 15th. Late applications may be considered with a late fee."
+    },
+    {
+      "question": "What is the fee structure?",
+      "answer": "The annual tuition fee ranges from $3000 to $6000 depending on the program. Additional fees include hostel charges, library fee, and examination fee. A detailed fee structure is available on our website."
+    },
+    {
+      "question": "Are scholarships available?",
+      "answer": "Yes, we offer merit-based and need-based scholarships. Students with high entrance test scores or excellent academic records can avail up to 100% tuition waiver. Sports and cultural scholarships are also available."
+    },
+    {
+      "question": "Do you provide hostel facilities?",
+      "answer": "Yes, separate hostels are available for boys and girls with single, double, and triple sharing rooms. Hostels include Wi-Fi, mess facilities, laundry, and 24/7 security."
+    },
+    {
+      "question": "What courses or programs do you offer?",
+      "answer": "We offer undergraduate and postgraduate programs in Computer Science, Artificial Intelligence, Data Science, Business Administration, Electrical Engineering, Mechanical Engineering, and Liberal Arts."
+    },
+    {
+      "question": "What is the duration of the degree programs?",
+      "answer": "Bachelor's programs are 4 years, Master's programs are 2 years, and PhD programs typically take 3 to 5 years to complete."
+    },
+    {
+      "question": "Is there a placement cell?",
+      "answer": "Yes, we have a dedicated Career Services and Placement Cell that organizes campus recruitment drives, internships, resume workshops, and interview preparation sessions for students."
+    },
+    {
+      "question": "Which companies visit for campus placements?",
+      "answer": "Top companies including Google, Microsoft, Amazon, Infosys, TCS, Accenture, and many startups visit our campus every year for placements and internships."
+    },
+    {
+      "question": "What are the library timings?",
+      "answer": "The central library is open from 8:00 AM to 10:00 PM on weekdays, and 9:00 AM to 6:00 PM on weekends. During exam periods, it remains open 24/7."
+    },
+    {
+      "question": "Is Wi-Fi available on campus?",
+      "answer": "Yes, high-speed Wi-Fi is available throughout the campus including classrooms, library, hostels, and common areas. Students get free unlimited access using their student ID credentials."
+    },
+    {
+      "question": "What sports facilities are available?",
+      "answer": "We have a fully equipped sports complex with cricket ground, football field, basketball court, tennis court, swimming pool, and an indoor gymnasium for students."
+    },
+    {
+      "question": "How can I contact the admissions office?",
+      "answer": "You can contact the admissions office by phone at +1-555-123-4567, email at admissions@university.edu, or visit in person between 9:00 AM and 5:00 PM on working days."
+    },
+    {
+      "question": "What is the refund policy?",
+      "answer": "Full refund is available if cancellation is made within 15 days of admission. After that, refund is processed as per university policy with applicable deductions for administrative charges."
+    },
+    {
+      "question": "Do you offer online or distance learning programs?",
+      "answer": "Yes, we offer several online certificate courses and a few distance learning degree programs. Details and enrollment information are available on our online learning portal."
+    },
+    {
+      "question": "What is the medium of instruction?",
+      "answer": "The primary medium of instruction is English for all academic programs. Some language courses are taught in their respective native languages."
+    },
+    {
+      "question": "Is transportation available for students?",
+      "answer": "Yes, university buses operate on multiple routes covering major areas of the city. Students can avail bus passes at subsidized rates from the transport office."
+    },
+    {
+      "question": "How do I reset my student portal password?",
+      "answer": "To reset your password, visit the student portal login page, click on Forgot Password, enter your registered email or student ID, and follow the instructions sent to your email."
+    },
+    {
+      "question": "What documents are required at the time of admission?",
+      "answer": "Required documents include high school transcripts, entrance test scorecard, government-issued ID proof, passport-sized photographs, character certificate, and admission fee receipt."
+    }
+  ]
+}
